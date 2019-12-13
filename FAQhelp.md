@@ -35,7 +35,7 @@ The [ZAP user group](https://groups.google.com/group/zaproxy-users) is a great p
 
 ### Ask on irc
 
-Some of the ZAP developers hang out on [irc.mozilla.org](https://chat.mibbit.com/?url=irc%3A%2F%2Firc.mozilla.org%2F%23websectools) in #websectools which you can access via that link or your favourite irc client.
+Many of ZAP contributors hang out on the [freenode](https://freenode.net/) [#zaproxy](https://webchat.freenode.net/#zaproxy) channel which you can access via that link or your favourite irc client.
 
 ### Ask on twitter
 
