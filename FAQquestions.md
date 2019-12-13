@@ -20,7 +20,7 @@ The [Scripts Group](https://groups.google.com/group/zaproxy-scripts) is the best
 
 ### IRC
 
-For more interaction you can also join the [Mozilla #websectools irc channel](irc://irc.mozilla.org/websectools) which is where many of the ZAP core contributors hang out.
+For more interaction you can also join the [freenode](https://freenode.net/) [#zaproxy](https://webchat.freenode.net/#zaproxy) channel which is where many of the ZAP core contributors hang out.
 
 
 ---
