@@ -1,7 +1,1 @@
-# What Causes: Exception in thread "AWT-EventQueue-0" when loading ZAP on Docked Mac OSX?
-
-As discussed in https://github.com/zaproxy/zaproxy/issues/5469, this issue seems to occur when laptops are docked. (The work around is to un-dock your system.)
-
-This is the same as https://github.com/oracle/visualvm/issues/84 which links to https://bugs.openjdk.java.net/browse/JDK-8223158
-
-This issue is unfortunately outside the control of the Zaproxy team.
+[This content has been moved to the new OWASP ZAP site](https://www.zaproxy.org/faq/what-causes-exception-in-thread-awt-eventqueue-0-when-loading-zap-on-docked-mac-osx/)

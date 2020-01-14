@@ -1,8 +1,1 @@
-# What are the command line options?
-
-See https://github.com/zaproxy/zap-core-help/wiki/HelpCmdline
-
-
----
-
-[Back to the FAQ](FAQtoplevel)
+[This content has been moved to the new OWASP ZAP site](https://www.zaproxy.org/faq/what-are-the-command-line-options/)

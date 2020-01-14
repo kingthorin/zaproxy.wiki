@@ -1,15 +1,1 @@
-# What should I do if ZAP doesnt detect a known problem?
-
-If ZAP fails to detect a known problem then please let us know!
-
-Obviously the more information you can give us the better, and the best option would be a simple one page 'proof of concept' in the form of a [wavsep](https://github.com/sectooladdict/wavsep) test - we can then include those in our regression tests.
-
-You can let us know via:
-  * A [new issue](https://github.com/zaproxy/zaproxy/issues/new)
-  * The [developers group](https://groups.google.com/group/zaproxy-develop)
-  * A private email to psiinon at gmail dot com
-
-
----
-
-[Back to the FAQ](FAQtoplevel)
+[This content has been moved to the new OWASP ZAP site](https://www.zaproxy.org/faq/what-should-i-do-if-zap-doesn-t-detect-a-known-problem/)

@@ -1,9 +1,1 @@
-# Can ZAP be used to test Windows 8 Metro apps?
-
-Yes, and theres an excellent description of how to do that written by Bill Sempf:
-http://www.sempf.net/post/Pentesting-Windows-8-Metro-Apps-with-Zed-Attack-Proxy
-
-
----
-
-[Back to the FAQ](FAQtoplevel)
+[This content has been moved to the new OWASP ZAP site](https://www.zaproxy.org/faq/can-zap-be-used-to-test-windows-8-metro-apps/)

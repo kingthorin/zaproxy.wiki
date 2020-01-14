@@ -7,9 +7,9 @@ The following the steps are based on spider/scan of Pixi at `http://localhost:80
 **Note**: This FAQ contains spoilers: `<details>` tags have been used to make them expandable and not immediately visible (which should work in most modern browsers).<br>
 **Note**: These instructions assume you've created a user: `test@example.com` with password: `testExample` (via http://localhost:8000/register).
 
-1) Access Pixi (http://localhost:8000/) while proxying through ZAP.
-2) Register a user (then logout if you're automatically logged in). Login with that user. Logout.
-3) Create "pixi" context (or edit the "Default Context"): <br>
+1. Access Pixi (http://localhost:8000/) while proxying through ZAP.
+2. Register a user (then logout if you're automatically logged in). Login with that user. Logout.
+3. Create "pixi" context (or edit the "Default Context"): <br>
 3a) "Include in Context": `http://localhost:8000.*` <br>
 3b) "Exclude from Context":  `http://localhost:8000/logout` <br>
 3c) "Flag as Context" > "pixi: Form-based Auth Login Request" `POST:login(pass,user)`.<br>
