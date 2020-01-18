@@ -65,7 +65,7 @@ Note that this will have to be done on Window, Linux and Mac OS.
 ### Update the online help
   1. TODO
 
-Note that when we publicize the release we always link to the release notes which are in the online help: https://github.com/zaproxy/zap-core-help/wiki/HelpReleasesReleases so its worth having these ready to commit as soon as the installers have been published.
+Note that when we publicize the release we always link to the release notes which are in the online help: https://www.zaproxy.org/docs/desktop/releases/ so its worth having these ready to commit as soon as the installers have been published.
 
 ### Tell key repackagers of the new release
   * Kali - https://bugs.kali.org/main_page.php

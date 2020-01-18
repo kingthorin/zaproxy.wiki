@@ -8,23 +8,23 @@ If you have any questions then please ask them on the [zaproxy-develop](https://
 
 ## Auto tag regexs
 
-You can get ZAP to automatically [tag](https://github.com/zaproxy/zap-core-help/wiki/HelpStartConceptsTags) requests and responses via:
+You can get ZAP to automatically [tag](https://www.zaproxy.org/docs/desktop/start/features/tags/) requests and responses via:
 > Tools / Options... / Passive Scan / "Add / Edit scan definition"
 
 ## Invoking other applications
 
 You can invoke other applications from ZAP passing across the context information.
 
-For more details see the [Options Application screen](https://github.com/zaproxy/zap-core-help/wiki/HelpAddonsInvokeOptions) in the User Guide.
+For more details see the [Options Application screen](https://www.zaproxy.org/docs/desktop/addons/invoke-applications/options/) in the User Guide.
 
 ## Custom Fuzzing files
 
-You can add your own [fuzzing](https://github.com/zaproxy/zap-core-help/wiki/HelpAddonsFuzzConcepts) files by via:
+You can add your own [fuzzing](https://www.zaproxy.org/docs/desktop/addons/fuzzer/) files by via:
 > Tools / Options... / Fuzzer / Add custom Fuzz file
 
 ## Custom Forced Browse files
 
-You can add your own [forced browse](https://github.com/zaproxy/zap-core-help/wiki/HelpAddonsBruteforceConcepts) files by via:
+You can add your own [forced browse](https://www.zaproxy.org/docs/desktop/addons/forced-browse/) files by via:
 > Tools / Options... / Forced Browse / Add custom Forced Browse file
 
 ## API
@@ -37,7 +37,7 @@ Full API documentation is now available at https://www.zaproxy.org/docs/api/
 
 Active Scan rules find potential vulnerabilities by attacking the target application.
 
-New [Active Scan](https://github.com/zaproxy/zap-core-help/wiki/HelpStartConceptsAscan) rules should be added to [ascanrulesAlpha add-on](https://github.com/zaproxy/zap-extensions/tree/master/addOns/ascanrulesAlpha/).
+New [Active Scan](https://www.zaproxy.org/docs/desktop/start/features/ascan/) rules should be added to [ascanrulesAlpha add-on](https://github.com/zaproxy/zap-extensions/tree/master/addOns/ascanrulesAlpha/).
 
 Active scan rules are loaded from the respective add-ons found in the `plugin` directory.
 
@@ -45,7 +45,7 @@ Active scan rules are loaded from the respective add-ons found in the `plugin` d
 
 Passive Scan rules find potential vulnerabilities just by examining the requests and responses in a background thread. They should not make any changes.
 
-New [Passive Scan](https://github.com/zaproxy/zap-core-help/wiki/HelpStartConceptsPscan) rules should be added to [pscanrulesAlpha add-on](https://github.com/zaproxy/zap-extensions/tree/master/addOns/pscanrulesAlpha) package.
+New [Passive Scan](https://www.zaproxy.org/docs/desktop/start/features/pscan/) rules should be added to [pscanrulesAlpha add-on](https://github.com/zaproxy/zap-extensions/tree/master/addOns/pscanrulesAlpha) package.
 
 Passive scan rules are loaded from the respective add-ons found in the `plugin` directory.
 

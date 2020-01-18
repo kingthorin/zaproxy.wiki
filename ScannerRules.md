@@ -2,12 +2,12 @@
 
 If you want to help improve the scanner rules then here are a few pointers.
 
-The [Active Scan](https://github.com/zaproxy/zap-core-help/wiki/HelpStartConceptsAscan) rules are defined in different add-ons depending on its quality:
+The [Active Scan](https://www.zaproxy.org/docs/desktop/start/features/ascan/) rules are defined in different add-ons depending on its quality:
   * Alpha - in [ascanrulesAlpha](https://github.com/zaproxy/zap-extensions/tree/master/addOns/ascanrulesAlpha/);
   * Beta - in [ascanrulesBeta](https://github.com/zaproxy/zap-extensions/tree/master/addOns/ascanrulesBeta/);
   * Release - in [ascanrules](https://github.com/zaproxy/zap-extensions/tree/master/addOns/ascanrules/);
 
-The [Passive Scan](https://github.com/zaproxy/zap-core-help/wiki/HelpStartConceptsPscan) rules are defined in different add-ons depending on its quality:
+The [Passive Scan](https://www.zaproxy.org/docs/desktop/start/features/pscan/) rules are defined in different add-ons depending on its quality:
   * Alpha - in [pscanrulesAlpha](https://github.com/zaproxy/zap-extensions/tree/master/addOns/pscanrulesAlpha/);
   * Beta - in [pscanrulesBeta](https://github.com/zaproxy/zap-extensions/tree/master/addOns/pscanrulesBeta/);
   * Release - in [pscanrules](https://github.com/zaproxy/zap-extensions/tree/master/addOns/pscanrules/);

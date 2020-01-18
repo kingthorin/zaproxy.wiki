@@ -34,7 +34,7 @@ Note that at 2.2.`*` header fields are also scanned by default (this can be disa
 
 | **Category** | **1.4.1** | **2.1.0** | **2.2.0** | **Trunk** | **Notes** |
 |:-------------|:----------|:----------|:----------|:----------|:----------|
-| Audit Features Comparison (33) | [9](http://www.sectoolmarket.com/audit-features-comparison-unified-list.html) | 13        | 13        | 13        | 2.0.0 adds support for RFI, LDAPi, CSRF. [Alpha Ascan rules](https://github.com/zaproxy/zap-extensions/wiki/HelpAddonsAscanrulesAlphaAscanalpha) add support for PXSS |
+| Audit Features Comparison (33) | [9](http://www.sectoolmarket.com/audit-features-comparison-unified-list.html) | 13        | 13        | 13        | 2.0.0 adds support for RFI, LDAPi, CSRF. [Alpha Ascan rules](https://www.zaproxy.org/docs/desktop/addons/active-scan-rules-alpha/) add support for PXSS |
 | Input Vector Support (19) | [2](http://www.sectoolmarket.com/input-vector-support-unified-list.html) | 3         | 6         | 6         | 2.0.0 adds support for: `WebSock`, 2.2.0 adds support for Header, XML, JSON |
 | Coverage Features Comparison (15) | [3](http://www.sectoolmarket.com/coverage-features-comparison-unified-list.html) | 4         | 4         |  4        | 2.0.0 adds support for: Ajax Crawler |
 | Authentication Features Comparison (17) | [14](http://www.sectoolmarket.com/authentication-features-comparison-unified-list.html) | 15        | 15        | 15        | 2.0.0 adds support for: Logout Detection |
