@@ -5,7 +5,6 @@ Note: while the process documented here technically works, it is not in line wit
 # Requirements
 
   * You will need a GitHub account. Now would be a good time to get one, if you don't already have one.
-  * If you want to push changes back to the ZAP repositories, you will need access. You'd best ask psiinon about this.
 
 # Preparations
 

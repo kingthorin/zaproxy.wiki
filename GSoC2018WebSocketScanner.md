@@ -162,7 +162,7 @@ Last but not least the WebSocket active scanner. Active Scanner infrastructure b
 * Write python script to collect the examples [PR#104](https://github.com/zaproxy/community-scripts/pull/104) and [PR#1637](https://github.com/zaproxy/zap-extensions/pull/1637)
 * Start planing the Test Framework and looking on [NanoHTTPD](https://en.wikipedia.org/wiki/NanoHTTPD) and [testutils](https://github.com/zaproxy/zap-extensions/tree/master/testutils/)
 * Figure out how NanoHttp works with websocket (related [issue](https://github.com/NanoHttpd/nanohttpd/issues/74))
-* Start Looking at [SiteTree](https://github.com/zaproxy/zaproxy/blob/develop/src/org/parosproxy/paros/model/SiteMap.java)
+* Start Looking at [SiteTree](https://github.com/zaproxy/zaproxy/blob/develop/zap/src/main/java/org/parosproxy/paros/model/SiteMap.java)
 * Start looking at script mechanism ([Script Console](https://www.zaproxy.org/docs/desktop/addons/script-console/), [Internal Scripting](https://github.com/zaproxy/zaproxy/wiki/InternalScripting ), [Video-1](https://www.youtube.com/playlist?list=PLEBitBW-Hlss4FQK4jor6ktOihEyA-gRv ) and [Video-2](https://www.youtube.com/playlist?list=PLEBitBW-Hlssk0Bdhwz2J3uxN3ulr3drj ))
 
 **Coding week - 02 (21/05 - 27/05)**
@@ -198,7 +198,7 @@ Last but not least the WebSocket active scanner. Active Scanner infrastructure b
 
 **Coding week - 07 (25/06 - 01/07)**
 * Weekly meeting 
-* Start looking at existing Alerts ([Alert](https://github.com/zaproxy/zaproxy/blob/develop/src/org/parosproxy/paros/core/scanner/Alert.java) and [alert](https://github.com/zaproxy/zaproxy/tree/develop/src/org/zaproxy/zap/extension/alert) )
+* Start looking at existing Alerts ([Alert](https://github.com/zaproxy/zaproxy/blob/develop/zap/src/main/java/org/parosproxy/paros/core/scanner/Alert.java) and [alert](https://github.com/zaproxy/zaproxy/tree/develop/zap/src/main/java/org/zaproxy/zap/extension/alert) )
 * Inactive due to Semester Exams
 
 **Coding week - 08 (02/07 - 08/07)**
@@ -221,7 +221,7 @@ Last but not least the WebSocket active scanner. Active Scanner infrastructure b
 * Make some research about JSON and how I could accomplish serialization and deserialization 
 * Be familiar with [GSON](https://github.com/google/gson) Library
 * Write experimental code about JSON Analyzer 
-* Start looking on existing Http Active Scanner ([scanner](https://github.com/zaproxy/zaproxy/tree/develop/src/org/parosproxy/paros/core/scanner) and [ascan](https://github.com/zaproxy/zaproxy/tree/develop/src/org/zaproxy/zap/extension/ascan)) 
+* Start looking on existing Http Active Scanner ([scanner](https://github.com/zaproxy/zaproxy/tree/develop/zap/src/main/java/org/parosproxy/paros/core/scanner) and [ascan](https://github.com/zaproxy/zaproxy/tree/develop/zap/src/main/java/org/zaproxy/zap/extension/ascan))
 * Start Coding for WebSocket Active Scanner
  
 **Coding week - 11 (23/07 - 29/07)**

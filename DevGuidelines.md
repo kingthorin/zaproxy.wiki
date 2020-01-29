@@ -8,13 +8,13 @@ As we get more and more people contributing to ZAP we need a set of rules and gu
 
   * Only check in a consistent set of changes. They dont have to fully implement new functionality, but they must not break existing functionality.
 
-  * All significant new code should be under the [org.zaproxy.zap](https://github.com/zaproxy/zaproxy/tree/develop/src/org/zaproxy/zap) package.
+  * All significant new code should be under the [org.zaproxy.zap](https://github.com/zaproxy/zaproxy/tree/develop/zap/src/main/java/org/zaproxy/zap) package.
 
   * If it is possible avoid introducing [un/boxings](https://docs.oracle.com/javase/tutorial/java/data/autoboxing.html) in new code.
 
-  * All code under the [org.zaproxy.zap](https://github.com/zaproxy/zaproxy/tree/develop/src/org/zaproxy/zap) package should compile without any warnings.
+  * All code under the [org.zaproxy.zap](https://github.com/zaproxy/zaproxy/tree/develop/zap/src/main/java/org/zaproxy/zap) package should compile without any warnings.
 
-  * Any changes to the [org.parosproxy.paros](https://github.com/zaproxy/zaproxy/tree/develop/src/org/parosproxy/paros) packages should be commented at the beginning of the class (This is a requirement of the Paros licence), and the comments should start with // ZAP: YYYY/MM/DD
+  * Any changes to the Paros classes (under the [org.parosproxy.paros](https://github.com/zaproxy/zaproxy/tree/develop/zap/src/main/java/org/parosproxy/paros) packages) should be commented at the beginning of the class (This is a requirement of the Paros licence), and the comments should start with // ZAP: YYYY/MM/DD
 
   * Make sure that any 3rd party code and libraries you introduce is licensed in a compatible way with the Apache v2 license. GPL code and libraries _can_ be used but only with the explicit consent of the original authors. Ask on the [Dev group](https://groups.google.com/group/zaproxy-develop) if you are unsure.
 
@@ -24,7 +24,7 @@ As we get more and more people contributing to ZAP we need a set of rules and gu
 
   * The UI should be consistent, so all controls should look similar and act in the same way. We can change the UI look and feel, but see the above point.
 
-  * All functionality should be fully documented in the [help pages](https://github.com/zaproxy/zap-core-help/tree/master/src/help/zaphelp). However the documentation can be added after the code has been checked in as long as this is done before the next release. Note that the wiki help pages must not be changed manually - these reflect the last release, and are generated from the help pages using a script.
+  * All functionality should be fully documented in the [help pages](https://github.com/zaproxy/zap-core-help/tree/master/addOns/help/). However the documentation can be added after the code has been checked in as long as this is done before the next release. Note that the wiki help pages must not be changed manually - these reflect the last release, and are generated from the help pages using a script.
 
   * Please create [Issues](https://github.com/zaproxy/zaproxy/issues) for all significant changes and post messages to the [development group](https://groups.google.com/group/zaproxy-develop) so that everyone knows whats going on
 
@@ -59,7 +59,7 @@ As we get more and more people contributing to ZAP we need a set of rules and gu
 
   * Function names should be descriptive, and use standard camelCaps (camelCase). Examples: `shouldRaiseAlertIfPasswordFieldAndFormHasNoAutocomplete()`, `shouldSetValuesToFieldsWithNoValueWhenParsingGetForm()`, `shouldAppendSessionFiletypeAndRetrieveSessionFileFromRelativePath()`.
   * Comments should be used to aide in increasing readability and classifying/tagging portions of Unit Test functions, such as: `\\Given`, `\\When`, `\\Then`. Example: 
-    * [1 - SessionUtilsUnitTest.java](https://github.com/thc202/zaproxy/blob/75d94411f14209db272dc05b4cd73ae2de9ce466/test/org/zaproxy/zap/model/SessionUtilsUnitTest.java#L28)
+    * [1 - SessionUtilsUnitTest.java](https://github.com/zaproxy/zaproxy/blob/4741552cebc0d860b0bb2cc605b0dcffe42ece83/zap/src/test/java/org/zaproxy/zap/model/SessionUtilsUnitTest.java#L45)
   * Unit Tests should cover at least all the main functionality of the item under test.
 
 ## Style Guidelines

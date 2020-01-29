@@ -28,7 +28,7 @@ This is actually a set of proposals, which are broken down for clarity:
 ### Terminology
 This is very much up in the air at the moment!
 
-There is a ZAP [Extension](https://github.com/zaproxy/zaproxy/blob/develop/src/org/parosproxy/paros/extension/Extension.java) class, so strictly speaking ZAP extensions just extend this class.
+There is a ZAP [Extension](https://github.com/zaproxy/zaproxy/blob/develop/zap/src/main/java/org/parosproxy/paros/extension/Extension.java) class, so strictly speaking ZAP extensions just extend this class.
 
 However we also have active and passive scanner rules, etc.
 

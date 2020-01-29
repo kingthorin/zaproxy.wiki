@@ -20,7 +20,7 @@ if (node) {
 ```
 
 Full details:
-  * [Latest source code](https://github.com/zaproxy/zaproxy/blob/develop/src/org/parosproxy/paros/model/SiteMap.java)
+  * [Latest source code](https://github.com/zaproxy/zaproxy/blob/develop/zap/src/main/java/org/parosproxy/paros/model/SiteMap.java)
   * [JavaDoc](JavaDocs)
 
 Links:

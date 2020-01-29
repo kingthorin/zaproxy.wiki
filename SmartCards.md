@@ -57,7 +57,7 @@ Where:
 
 Note that 32-bit drivers are commonly stored under "C:\Windows\System32\" or "/usr/lib/", while 64-bit drivers can be found at "C:\WINDOWS\SysWOW64\" or "/usr/lib64/". If no architecture is provided, it means that the driver is architecture-agnostic, and it is commonly stored (for Windows) under the applications directory: "C:\Program Files\".
 
-The most current version of the drivers.xml configuration file is available on the official ZAP SVN repository: https://github.com/zaproxy/zaproxy/blob/develop/src/xml/drivers.xml
+The most current version of the drivers.xml configuration file is available on the official ZAP SVN repository: https://github.com/zaproxy/zaproxy/blob/develop/zap/src/main/resources/org/zaproxy/zap/resources/drivers.xml
 
 
 # How can I contribute to ZAP SmartCard Project?

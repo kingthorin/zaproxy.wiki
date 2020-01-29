@@ -56,7 +56,7 @@ if (hr) {
 }
 ```
 Full details:
-  * [Latest source code](https://github.com/zaproxy/zaproxy/blob/develop/src/org/parosproxy/paros/extension/history/ExtensionHistory.java)
+  * [Latest source code](https://github.com/zaproxy/zaproxy/blob/develop/zap/src/main/java/org/parosproxy/paros/extension/history/ExtensionHistory.java)
   * [JavaDoc](JavaDocs)
 
 Links:
