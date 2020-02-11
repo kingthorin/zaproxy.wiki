@@ -6,7 +6,7 @@ Last full update of Status column: 20180523.
 
 | **Name/Link** | **Description** | **Status** |
 |:--------------|:----------------|------------|
-| [Jenkins zap-plugin](https://wiki.jenkins.io/display/JENKINS/zap+plugin) | The official Jenkins plugin for ZAP. (https://github.com/jenkinsci/zap-plugin) | Active |
+| [node-zaproxy](https://www.npmjs.org/package/zaproxy) | ZAProxy Client API for Node.js. Generated using the ZAProxy API generator | Active |
 | [zap-cli](https://github.com/Grunny/zap-cli) | A simple tool for interacting with OWASP ZAP from the commandline | Active |
 | [owasp-zap-vsts-task](https://github.com/kasunkv/owasp-zap-vsts-task) | Visual Studio Team Services build/release task for running OWASP ZAP automated security tests | Active |
 | [zap-sonar-plugin](https://github.com/Coveros/zap-sonar-plugin) | Home of the ZAP SonarQube plugin. Integrates OWASP Zed Attack Proxy reports into SonarQube | Active |
@@ -20,7 +20,7 @@ Last full update of Status column: 20180523.
 | [grunt-zaproxy](https://github.com/TeamPraxis/grunt-zaproxy) | Grunt tasks for ZAProxy |  Stale |
 | [HtmlReportThroughZapAPIs](https://github.com/gmaran23/HtmlReportThroughZapAPIs) | Workaround scripts to enable html report formatting with the OWASP ZAP APIs | Stale |
 | [minion-zap-plugin](https://github.com/mozilla/minion-zap-plugin) | Minion ZAP Plugin | Stale |
-| [node-zaproxy](https://www.npmjs.org/package/zaproxy) | ZAProxy Client API for Node.js. Generated using the ZAProxy API generator | &nbsp; |
+| [Jenkins zap-plugin](https://wiki.jenkins.io/display/JENKINS/zap+plugin) | The official Jenkins plugin for ZAP. (https://github.com/jenkinsci/zap-plugin) | Stale |
 | [OwaspZap](https://github.com/SUSE/owasp_zap) | A ruby client to access the HTTP API from ZAP Proxy | Stale |
 | [owasp\_zap](https://github.com/vpereira/owasp_zap) | A ruby client to access the HTTP API from ZAP | Stale |
 | [OWASP\_ZAP-OSX](https://github.com/BuddhaLabs/OWASP_ZAP-OSX) | OWASP ZAP OSX Installer - Hackports Submodule | Stale |
