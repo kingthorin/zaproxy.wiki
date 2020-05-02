@@ -71,8 +71,8 @@ The following guidelines apply to ZAP's text elements as represented in English 
 
 The name `ZAP` should be used in the majority of cases. If the article or context is more formal then `Zed Attack Proxy`. In general `Zaproxy` shouldn't be used, it has been used as an identifier various places when ZAP (zap) wasn't available or applicable (too short, etc). If `Zaproxy` must be used please be aware that it should be said (or read) as "Zed-Ay-proxy".
 
-### Text: Titles, Menu Items, Options, and Tool Tips
-Titles, menu items, options, and tool tips text should be represented using Title Capitalization as defined by the 'Chicago Manual of Style'. For quick reference you can use this online tool: https://capitalizemytitle.com/#Chicago (make sure you select the "Chicago" tab). The only exception here would be for strings that form full sentences (ending with proper punctuation).
+### Text: Titles, Menu Items, and Options
+Titles, menu items, and options text should be represented using Title Capitalization as defined by the 'Chicago Manual of Style'. For quick reference you can use this online tool: https://capitalizemytitle.com/#Chicago (make sure you select the "Chicago" tab). The only exception here would be for strings that form full sentences (ending with proper punctuation).
 
 ***
 
