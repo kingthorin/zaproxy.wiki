@@ -55,6 +55,8 @@ As we get more and more people contributing to ZAP we need a set of rules and gu
 
   * Add-ons should not make unsolicited external requests except for the purposes of checking for updates to resources, and even then only if explicitly approved by the user
 
+  * Scan rule classes should be named with the suffix `ScanRule` for consistency. There is no need for a prefix such as `Test` or `Scan`, and acronyms within class names should follow camelCase (not be full caps).
+
 ## Unit Test Specific Guidelines
 
   * Function names should be descriptive, and use standard camelCaps (camelCase). Examples: `shouldRaiseAlertIfPasswordFieldAndFormHasNoAutocomplete()`, `shouldSetValuesToFieldsWithNoValueWhenParsingGetForm()`, `shouldAppendSessionFiletypeAndRetrieveSessionFileFromRelativePath()`.
