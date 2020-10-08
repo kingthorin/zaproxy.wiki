@@ -1,10 +1,10 @@
+# Latest Videos
+
+The latest ZAP videos are all on the ZAP website: [https://www.zaproxy.org/videos/](https://www.zaproxy.org/videos/)
+
 # Tutorial Videos
 
-This is a set of [tutorial videos](http://www.youtube.com/playlist?list=PLEBitBW-Hlsv8cEIUntAO8st2UGhmrjUB&feature=view_all) that we are working on.
-
-Also have a look at the [ZAP 4 QA videos](ZAP4QA) which are an ongoing series of videos teaching ZAP to Mozilla QA people.
-
-More tutorial videos are [planned](VideoTutorials).
+This is an older set of videos, [tutorial videos](http://www.youtube.com/playlist?list=PLEBitBW-Hlsv8cEIUntAO8st2UGhmrjUB&feature=view_all) some of which may be a bit out of date.
 
 For other videos (eg from conferences) please see: [Other Videos](VideosOther)
 
