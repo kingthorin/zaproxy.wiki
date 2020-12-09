@@ -2,7 +2,7 @@
 
 **For the latest ZAP developer docs see https://www.zaproxy.org/docs/developer/**
 
-**We are in the process of migrating contyent from this wiki to the ZAP website, so that is the first place you should look. These links will stay here while they might have additional useful information but be aware that they may also be out of date.**
+**We are in the process of migrating content from this wiki to the ZAP website, so that is the first place you should look. These links will stay here while they might have additional useful information but be aware that they may also be out of date.**
 
 For an overview on how to build ZAP see [BUILDING.md](https://github.com/zaproxy/zaproxy/blob/develop/BUILDING.md)
 
