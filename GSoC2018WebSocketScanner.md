@@ -167,7 +167,7 @@ Last but not least the WebSocket active scanner. Active Scanner infrastructure b
 
 **Coding week - 02 (21/05 - 27/05)**
 * Weekly meeting 
-* Start looking at community scripts about [variants](https://github.com/zaproxy/community-scripts/tree/master/variant) 
+* Start looking at community scripts about [variants](https://github.com/zaproxy/community-scripts/tree/main/variant) 
 * Create a [mockup](https://drive.google.com/file/d/1q15UJifoTNrzgnUoN8SspTeQBrdjhW2c/view) about WebSocket TreeMap
 * Write "How to build ZAP with InteliJ [wiki](https://github.com/zaproxy/zaproxy/wiki/HowToBuildZapWithIntellij)"
 * Start writing code for Test Framework 
@@ -176,7 +176,7 @@ Last but not least the WebSocket active scanner. Active Scanner infrastructure b
 **Coding week - 03 (28/05 - 03/06)**
 * Weekly meeting 
 * Initial structure about WebSocket Tree Map proposed
-* Some study requierments about [EventDispatch Thread](https://docs.oracle.com/javase/tutorial/uiswing/concurrency/dispatch.html)
+* Some study requirements about [EventDispatch Thread](https://docs.oracle.com/javase/tutorial/uiswing/concurrency/dispatch.html)
 * [PR#104](https://github.com/zaproxy/community-scripts/pull/104) and [PR#1637](https://github.com/zaproxy/zap-extensions/pull/1637) get merged 
 * Plan the architecture about WebSocket TreeMap 
 * Start Coding for WebSocket TreeMap
