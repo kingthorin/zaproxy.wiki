@@ -1,7 +1,6 @@
 * [Screenshots](Screenshots)
 * [Slides](Slides)
 * [Development](Development)
-  * [JavaDocs](JavaDocs)
   * [SmartCards](SmartCards)
   * [Internal Details](InternalDetails)
     * [GUI Programming](UiStartDevelopment)
