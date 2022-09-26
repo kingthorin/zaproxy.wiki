@@ -1,3 +1,5 @@
+This page is no longer maintained, it has been left purely for historic purposes.
+
 # Checks supported by Watcher
 
 [Issue 244](https://github.com/zaproxy/zaproxy/issues/244) has been raised to cover enhancing ZAP to support all of these rules.
