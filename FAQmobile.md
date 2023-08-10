@@ -1,1 +1,1 @@
-[This content has been moved to the new OWASP ZAP site](https://www.zaproxy.org/faq/can-zap-be-used-to-test-mobile-apps/)
+[This content has been moved to the new ZAP site](https://www.zaproxy.org/faq/can-zap-be-used-to-test-mobile-apps/)

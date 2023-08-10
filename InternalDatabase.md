@@ -1,1 +1,1 @@
-[This content has been moved to the new OWASP ZAP website.](https://www.zaproxy.org/docs/developer/zap-session-db/)
+[This content has been moved to the new ZAP website.](https://www.zaproxy.org/docs/developer/zap-session-db/)
